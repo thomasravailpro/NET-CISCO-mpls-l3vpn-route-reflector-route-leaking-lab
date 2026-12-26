@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 830" width="1400" height="830" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1400" height="830" fill="#fff"/>
+<rect x="30" y="30" width="970" height="540" rx="18" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="52" y="64" font-size="18" fill="#1f2937" font-weight="700" text-anchor="start">Provider core, AS 100</text>
+<text x="52" y="88" font-size="15" fill="#475569" font-weight="400" text-anchor="start">OSPF area 0, LDP</text>
+<line x1="495" y1="115" x2="345" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="379.0" y="200.5" width="82" height="22" rx="5" fill="#f1f5f9"/>
+<text x="420.0" y="216.5" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">6.6.6.0/24</text>
+<line x1="495" y1="115" x2="645" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="529.0" y="200.5" width="82" height="22" rx="5" fill="#f1f5f9"/>
+<text x="570.0" y="216.5" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">7.7.7.0/24</text>
+<line x1="120" y1="310" x2="345" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="200.5" y="298.0" width="64" height="22" rx="5" fill="#f1f5f9"/>
+<text x="232.5" y="314.0" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">1.1.1.0/24</text>
+<line x1="645" y1="310" x2="870" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="725.5" y="298.0" width="64" height="22" rx="5" fill="#f1f5f9"/>
+<text x="757.5" y="314.0" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">3.3.3.0/24</text>
+<line x1="345" y1="310" x2="645" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="425.0" y="298.0" width="66" height="22" rx="5" fill="#f1f5f9"/>
+<text x="458.0" y="314.0" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">2.2.2.0/24</text>
+<line x1="495" y1="490" x2="345" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="379.0" y="388.0" width="82" height="22" rx="5" fill="#f1f5f9"/>
+<text x="420.0" y="404.0" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">4.4.4.0/24</text>
+<line x1="495" y1="490" x2="645" y2="310" stroke="#475569" stroke-width="2.5"/>
+<rect x="529.0" y="388.0" width="82" height="22" rx="5" fill="#f1f5f9"/>
+<text x="570.0" y="404.0" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">5.5.5.0/24</text>
+<path d="M120 275 C120 160 260 115 425 115" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="9 6"/><path d="M870 275 C870 160 730 115 565 115" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="9 6"/><path d="M495 150 L495 455" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="9 6"/>
+<rect x="166.0" y="150" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="212" y="166" font-size="13" fill="#c2410c" font-weight="600" text-anchor="middle">iBGP VPNv4</text>
+<rect x="732.0" y="150" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="778" y="166" font-size="13" fill="#c2410c" font-weight="600" text-anchor="middle">iBGP VPNv4</text>
+<rect x="449.0" y="240" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="495" y="256" font-size="13" fill="#c2410c" font-weight="600" text-anchor="middle">iBGP VPNv4</text>
+<line x1="120" y1="345" x2="120" y2="625" stroke="#475569" stroke-width="2.5"/>
+<rect x="74.0" y="523" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="120.0" y="539" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">10.0.10.0/24</text>
+<rect x="48" y="625" width="144" height="84" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="120" y="650" font-size="15" fill="#be185d" font-weight="700" text-anchor="middle">CE1, AS 10</text>
+<text x="120" y="672" font-size="14" fill="#be185d" font-weight="600" text-anchor="middle">VRF HOMOL</text>
+<text x="120" y="695" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">200.1.1.1</text>
+<line x1="495" y1="525" x2="495" y2="625" stroke="#475569" stroke-width="2.5"/>
+<rect x="449.0" y="588" width="92" height="22" rx="5" fill="#fff"/>
+<text x="495.0" y="604" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">10.0.20.0/24</text>
+<rect x="423" y="625" width="144" height="84" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="495" y="650" font-size="15" fill="#b91c1c" font-weight="700" text-anchor="middle">CE2, AS 20</text>
+<text x="495" y="672" font-size="14" fill="#b91c1c" font-weight="600" text-anchor="middle">VRF PROD</text>
+<text x="495" y="695" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">200.2.2.2</text>
+<line x1="850" y1="345" x2="770" y2="625" stroke="#475569" stroke-width="2.5"/>
+<rect x="749.7142857142857" y="523" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="795.7142857142857" y="539" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">10.0.30.0/24</text>
+<rect x="698" y="625" width="144" height="84" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="770" y="650" font-size="15" fill="#b91c1c" font-weight="700" text-anchor="middle">CE3, AS 30</text>
+<text x="770" y="672" font-size="14" fill="#b91c1c" font-weight="600" text-anchor="middle">VRF PROD</text>
+<text x="770" y="695" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">200.3.3.3</text>
+<line x1="890" y1="345" x2="925" y2="625" stroke="#475569" stroke-width="2.5"/>
+<rect x="867.75" y="523" width="92" height="22" rx="5" fill="#f1f5f9"/>
+<text x="913.75" y="539" font-size="12" fill="#475569" font-weight="600" text-anchor="middle">10.0.40.0/24</text>
+<rect x="853" y="625" width="144" height="84" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="925" y="650" font-size="15" fill="#6d28d9" font-weight="700" text-anchor="middle">CE4, AS 30</text>
+<text x="925" y="672" font-size="14" fill="#6d28d9" font-weight="600" text-anchor="middle">VRF TEST</text>
+<text x="925" y="695" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">200.4.4.4</text>
+<rect x="425" y="80" width="140" height="70" rx="10" fill="#c2410c"/>
+<text x="495" y="102" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">RR1</text>
+<text x="495" y="121" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">route reflector</text>
+<text x="495" y="140" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.6.6.6</text>
+<rect x="50" y="275" width="140" height="70" rx="10" fill="#15803d"/>
+<text x="120" y="297" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">PE1</text>
+<text x="120" y="316" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">provider edge</text>
+<text x="120" y="335" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.1.1.1</text>
+<rect x="425" y="455" width="140" height="70" rx="10" fill="#15803d"/>
+<text x="495" y="477" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">PE2</text>
+<text x="495" y="496" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">provider edge</text>
+<text x="495" y="515" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.4.4.4</text>
+<rect x="800" y="275" width="140" height="70" rx="10" fill="#15803d"/>
+<text x="870" y="297" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">PE3</text>
+<text x="870" y="316" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">provider edge</text>
+<text x="870" y="335" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.5.5.5</text>
+<rect x="275" y="275" width="140" height="70" rx="10" fill="#334155"/>
+<text x="345" y="297" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">P1</text>
+<text x="345" y="316" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">label switching</text>
+<text x="345" y="335" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.2.2.2</text>
+<rect x="575" y="275" width="140" height="70" rx="10" fill="#334155"/>
+<text x="645" y="297" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">P2</text>
+<text x="645" y="316" font-size="12" fill="#fff" font-weight="400" text-anchor="middle">label switching</text>
+<text x="645" y="335" font-size="14" fill="#fff" font-weight="400" text-anchor="middle">100.3.3.3</text>
+<rect x="1025" y="30" width="345" height="680" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1197" y="66" font-size="17" fill="#1f2937" font-weight="700" text-anchor="middle">Route leaking between the VRFs</text>
+<rect x="1050" y="95" width="295" height="106" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+<text x="1197" y="125" font-size="17" fill="#be185d" font-weight="700" text-anchor="middle">VRF HOMOL</text>
+<text x="1197" y="151" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">PE1: CE1</text>
+<text x="1197" y="179" font-size="14" fill="#be185d" font-weight="700" text-anchor="middle">Exports RT 999:999</text>
+<rect x="1050" y="334" width="295" height="106" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="1197" y="364" font-size="17" fill="#b91c1c" font-weight="700" text-anchor="middle">VRF PROD</text>
+<text x="1197" y="390" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">PE2: CE2, PE3: CE3</text>
+<text x="1197" y="418" font-size="14" fill="#b91c1c" font-weight="700" text-anchor="middle">Exports RT 123:123</text>
+<rect x="1050" y="573" width="295" height="106" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="1197" y="603" font-size="17" fill="#6d28d9" font-weight="700" text-anchor="middle">VRF TEST</text>
+<text x="1197" y="629" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">PE3: CE4</text>
+<text x="1197" y="657" font-size="14" fill="#6d28d9" font-weight="700" text-anchor="middle">Exports RT 456:456</text>
+<line x1="1120" y1="203" x2="1120" y2="319" stroke="#be185d" stroke-width="4"/>
+<path d="M1111 317 L1129 317 L1120 331 Z" fill="#be185d"/>
+<rect x="1067.0" y="244.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1120" y="260.0" font-size="13" fill="#be185d" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1067.0" y="266.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1120" y="282.0" font-size="13" fill="#be185d" font-weight="600" text-anchor="middle">999:999</text>
+<line x1="1275" y1="331" x2="1275" y2="215" stroke="#b91c1c" stroke-width="4"/>
+<path d="M1266 217 L1284 217 L1275 203 Z" fill="#b91c1c"/>
+<rect x="1222.0" y="244.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1275" y="260.0" font-size="13" fill="#b91c1c" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1222.0" y="266.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1275" y="282.0" font-size="13" fill="#b91c1c" font-weight="600" text-anchor="middle">123:123</text>
+<line x1="1120" y1="570" x2="1120" y2="454" stroke="#6d28d9" stroke-width="4"/>
+<path d="M1111 456 L1129 456 L1120 442 Z" fill="#6d28d9"/>
+<rect x="1067.0" y="483.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1120" y="499.0" font-size="13" fill="#6d28d9" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1067.0" y="505.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1120" y="521.0" font-size="13" fill="#6d28d9" font-weight="600" text-anchor="middle">456:456</text>
+<line x1="1275" y1="442" x2="1275" y2="558" stroke="#b91c1c" stroke-width="4"/>
+<path d="M1266 556 L1284 556 L1275 570 Z" fill="#b91c1c"/>
+<rect x="1222.0" y="483.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1275" y="499.0" font-size="13" fill="#b91c1c" font-weight="600" text-anchor="middle">imported RT</text>
+<rect x="1222.0" y="505.0" width="106" height="22" rx="5" fill="#fff"/>
+<text x="1275" y="521.0" font-size="13" fill="#b91c1c" font-weight="600" text-anchor="middle">123:123</text>
+<line x1="60" y1="745" x2="105" y2="745" stroke="#475569" stroke-width="3"/>
+<text x="115" y="750" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">Physical link</text>
+<line x1="240" y1="745" x2="285" y2="745" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="295" y="750" font-size="14" fill="#1f2937" font-weight="400" text-anchor="start">iBGP VPNv4 session</text>
+<text x="465" y="750" font-size="14" fill="#475569" font-weight="400" text-anchor="start">The address in each router is its Loopback0. The CE routers use eBGP with their PE.</text>
+<text x="700" y="797" font-size="17" fill="#1f2937" font-weight="600" text-anchor="middle">PROD exchanges routes with HOMOL and TEST. HOMOL and TEST stay isolated from each other.</text>
+</svg>
